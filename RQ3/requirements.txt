@@ -1,0 +1,12 @@
+numpy==2.2.6
+scipy==1.17.1
+pandas==2.3.3
+PyWavelets==1.10.0
+pyarrow==25.0.0
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+requests==2.32.5
+numba==0.68.0
+matplotlib==3.10.7
+torch==2.9.0
+termcolor==3.4.0

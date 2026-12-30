@@ -1,0 +1,13 @@
+domain,bank,rejected
+US,0,37
+US,1,45
+US,2,64
+CN,0,45
+CN,1,40
+CN,2,63
+ETF_US,0,58
+ETF_US,1,42
+ETF_US,2,56
+ETF_CN,0,41
+ETF_CN,1,52
+ETF_CN,2,46

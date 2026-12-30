@@ -1,0 +1,7 @@
+domain,split,N,synchronized,after,retained,null_mean,null_max
+US,dev,3021,459,0,0,0.0,0
+US,val,753,120,0,0,0.0,0
+US,test,696,51,0,0,0.0,0
+CN,dev,2919,648,6,6,0.0,0
+CN,val,727,42,0,0,0.0,0
+CN,test,668,72,0,0,0.0,0
